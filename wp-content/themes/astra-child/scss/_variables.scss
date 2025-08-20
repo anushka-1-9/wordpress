@@ -1,0 +1,15 @@
+// Contains global variables like colors, fonts, spacing, and other reusable values. 
+// Used this file to maintain consistent design tokens across the project.
+
+$color-bg: #0f2435;
+$color-card: #1A2F42;
+$color-text: #a5b8c8;
+$color-heading: #ffffff;
+$color-date: #6A7282;
+$color-bg-cat: #00CDE6;
+
+$font-family: 'Segoe UI', Arial, sans-serif;
+$radius: 5% 0;
+$cat-radius: 0.3125rem 0;
+$btn-radius: 0.9375rem 0;
+$transition: all 0.3s ease;

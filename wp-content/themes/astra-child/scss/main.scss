@@ -1,0 +1,18 @@
+// Root SCSS file that imports all partials and compiles the final CSS
+
+@use "variables" as *;
+@use "grid";
+@use "cards";
+@use "singlenews";
+
+
+body {
+  background-color: $color-bg !important;
+  color: $color-text;
+  font-family: $font-family;
+}
+
+
+
+
+

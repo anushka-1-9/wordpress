@@ -1,0 +1,10 @@
+# Cache, logs, backups
+wp-content/cache/
+wp-content/backups/
+wp-content/*.log
+
+# Node  dependencies
+node_modules/
+
+# Sensitive config
+wp-config.php

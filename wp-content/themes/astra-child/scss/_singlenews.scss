@@ -1,0 +1,61 @@
+//css for all other elements
+
+@use "variables" as *;
+
+h1.wp-block-heading, .wp-p-text {
+    text-align: center;
+    font-weight: 400;
+}
+
+h1.wp-block-heading, .ast-post-format-.single-layout-1 h1, h1.page-title.ast-archive-title {
+  color: $color-heading;
+}
+
+.ast-page-builder-template .entry-content[data-ast-blocks-layout] > .wp-p-text {
+  color: $color-text;
+  max-width: 700px;
+   width: 100%;
+   padding: 0 1rem;
+}
+
+.entry-content {
+  padding: 3rem 0;
+}
+
+a.wp-block-button__link.wp-element-button {
+  background: $color-bg-cat;
+  color: $color-heading;
+  border-radius: $btn-radius;
+  font-weight: 400;
+  text-transform: capitalize;
+
+  &:hover {
+    background: $color-heading;
+    color: $color-bg-cat;
+  }
+}
+
+.ast-separate-container section.ast-archive-description {
+    background: transparent;
+}
+
+.ast-separate-container .ast-archive-description .ast-archive-title {
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+.ast-post-format-.blog-layout-4.ast-article-inner {
+  background: $color-card;
+}
+
+h2.entry-title.ast-blog-single-element a {
+  color: $color-heading;
+}
+
+.ast-separate-container .ast-article-single:not(.ast-related-post) {
+  background: transparent;
+}
+
+.single .post-navigation a, .entry-meta, .entry-meta span, .ast-blog-single-element.ast-taxonomy-container a {
+  color: $color-bg-cat;
+}
